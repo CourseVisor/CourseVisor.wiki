@@ -1,4 +1,5 @@
 Here are some expectations that we all agreed to follow.
+
 Communication: 
 - Slack channel
 - Google Hangouts for video calls
