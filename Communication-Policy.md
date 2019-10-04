@@ -2,6 +2,7 @@ Welcome to the CourseVisor wiki!
 
 Communication: 
 Slack channel
+
 Google Hangouts for video calls
 
 Expectations for Replying: 
