@@ -1,9 +1,8 @@
 Welcome to the CourseVisor wiki!
 
 Communication: 
-Slack channel
-
-Google Hangouts for video calls
+- Slack channel
+- Google Hangouts for video calls
 
 Expectations for Replying: 
 - 24 hours for weekdays
