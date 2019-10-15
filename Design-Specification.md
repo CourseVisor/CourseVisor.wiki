@@ -5,3 +5,4 @@ Registration is a stressful time for college students. Students are tasked with 
 # Design Solution
 
 Our solution envisions a website that enables students to check the reviews of a course for a particular instructor and submit their own reviews if they wish. 
+![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/homepage.png)
