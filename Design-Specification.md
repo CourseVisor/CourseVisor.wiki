@@ -6,16 +6,18 @@ Registration is a stressful time for college students. Students are tasked with 
 
 Our solution envisions a website that enables students to check the reviews of a course for a particular instructor and submit their own reviews if they wish. 
 
-
+* Homepage
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/homepage.png)
 
 This is the homepage of our website. On this page, students can achieve three different tasks. Firstly, they can use the search bar to search for a particular course with the prefix and course number. They can also choose to log in or sign up from the navigation bar. Lastly, they can choose to submit a new review for a course. 
 
+* Search Result page
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/searchresult.png)
 
 This is the search result page. After students search for a course, the website shows a list of instructors who are teaching the course currently or have taught the courses before. Students can then choose the instructor accordingly to see the reviews. Users are also able to log out on this page and will be redirected to the home page. 
 
+* Course Review Page
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/course.png)
-This is the course review page. This page contains the main functionality to address our problem. The review page shows the course review for a particular instructor. Students are able to see the overall ratings and individual reviews for the course of the instructor. Additionally, students can click “submit new review” to be redirected to the new review page. Lastly, students can choose to “log out” and be redirected to the home page.
+This is the course review page. This page contains the main functionality to address our problem. The review page shows the course review for a particular instructor. Students are able to see the overall ratings and individual reviews for the course of the instructor. Additionally, students can click “submit a new review” to be redirected to the new review page. Lastly, students can choose to “log out” and be redirected to the home page.
 
 
