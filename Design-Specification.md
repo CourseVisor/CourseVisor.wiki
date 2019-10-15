@@ -37,4 +37,4 @@ A standard sign up page. Users are required to enter the information needed to c
 * Log in page
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/login.png)
 
-A standard login page.This page will be shown when users click “log in” anywhere in our website. Users will be required to enter username/email and password in order to log in their account. They can also click to “keep me logged in” so that browser will keep you log in unless you explicitly log out. Users can click “forgot password” to reset their password and click “sign up” if they do not have accounts on our website. 
+A standard login page. This page will be shown when users click “log in” anywhere on our website. Users will be required to enter username/email and password in order to log in to their accounts. They can also click to “keep me logged in” so that the browser will keep you logged in unless you explicitly log out. Users can click “forgot password” to reset their password and click “sign up” if they do not have accounts on our website. 
