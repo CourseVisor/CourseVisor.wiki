@@ -1,10 +1,10 @@
 # Problem Statement
-Registration is a stressful time for college students. Students are tasked with registering for classes via university portals that don’t have detailed course descriptions. Students always just receive abstract information about the course objective, but no awareness of the course structure and content in a student-centered way. Students have to rely on word of mouth to gather useful information, which is often ineffective. Current course evaluation resources such as RateMyProfessor and Uloop are centered around instructor performance such as ratings and evaluations, but not the course content that students care about. 
 
+Registration is a stressful time for college students. Students are tasked with registering for classes via university portals that lack detailed course descriptions. Students receive preliminary information about course objectives but obtain little knowledge of course structure and content in a student-centered way. Students have to rely on word of mouth through personal relationships to gather useful information, which is often ineffective given the variation of a course depending on its instructor. Current course evaluation resources such as RateMyProfessor and Uloop are centered around instructor performance such as ratings and evaluations but not the course content that students are interested in. 
 
 # Design Solution
 
-Our solution envisions a website that enables students to check the reviews of a course for a particular instructor and submit their own reviews if they wish. 
+Our solution envisions a website that enables students to read and submit reviews of university courses for a particular instructor. 
 
 * Homepage
 
