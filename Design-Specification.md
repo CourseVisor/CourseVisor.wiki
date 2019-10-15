@@ -34,6 +34,13 @@ This is the page when there is no existing review of a course for an instructor.
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/course.png)
 This is the course review page. This page contains the main functionality to address our problem. The review page shows the course review for a particular instructor. Students are able to see the overall ratings and individual reviews for the course of the instructor. Additionally, students can click “submit a new review” to be redirected to the new review page. Lastly, students can choose to “log out” and be redirected to the home page.
 
+* Submit new review
+
+
+![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/new_submit_autofill.png)
+
+This is the review submission page. When users click the "submit new review" from any specific course review page, the website will direct them to this page and autofill the course name and instructor name. In this page, users will be required to give numerical ratings on different aspects of a course, like workload, the number of readings, grading scheme. We have not decided on specific topics for users to rate. After giving numerical ratings, students can select the tags that are suitable for the review and write their own text reviews for the course. When students are done writing the review, they can choose either "submit" to submit the review to "cancel" to leave the page without any submission.
+
 
 * Sign up page
 
