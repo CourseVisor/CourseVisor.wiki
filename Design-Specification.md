@@ -25,6 +25,7 @@ This is the search result page. After students search for a course, the website 
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/no_review_yet.png)
 
+
 This is the page when there is no existing review of a course for an instructor. In this case, the website will prompt users to submit a new review by clicking "submit new review".
 
 * Course Review Page
