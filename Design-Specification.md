@@ -20,9 +20,12 @@ This is the homepage of our website. On this page, students can achieve three di
 
 This is the search result page. After students search for a course, the website shows a list of instructors who are teaching the course currently or have taught the courses before. Students can then choose the instructor accordingly to see the reviews. Users are also able to log out on this page and will be redirected to the home page. 
 
-* No result match page
+* No existing review page
+
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/no_review_yet.png)
+
+This is the page when there is no existing review of a course for an instructor. In this case, the website will prompt users to submit a new review by clicking "submit new review".
 
 * Course Review Page
 
