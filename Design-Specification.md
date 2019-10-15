@@ -11,7 +11,7 @@ Our solution envisions a website that enables students to read and submit review
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/homepage.png)
 
-This is the homepage of our website. On this page, users can achieve three different tasks. Firstly, they can use the search bar to search for a particular course with the prefix and course number. Users can also choose to log in or sign up from the navigation bar. Lastly, they can choose to submit a new review for a course. 
+This is the homepage of our website. On this page, users can achieve three different tasks. Firstly, they can use the search bar to search for a particular course with the prefix and course number. Users can also choose to log in or sign up from the navigation bar, redirecting users to the login page or sign up page, respectively. Lastly, they can choose to submit a new review for a course. This will redirect users to the sign in page if users are not signed in. If the user is already signed in, clicking "submit new review" will redirect users to the review submission page.
 
 * Sign up page
 
@@ -28,7 +28,7 @@ A standard login page. This page will be shown when users click “log in” any
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/searchresult.png)
 
-This is the search result page. After users search for a course, the website shows a list of instructors who are currently teaching the course or have previously taught the courses. Users can then choose an instructor to see the view reviews for the respective course and instructor. Users are also able to log out on this page and will be redirected to the home page. 
+This is the search result page. After users search for a course, the website shows a list of instructors who are currently teaching the course or have previously taught the courses. Users can then choose an instructor to see the view reviews for the respective course and instructor. This will take users to the course review page. Users are also able to log out on this page and will be redirected to the home page. 
 
 * No existing review page
 
