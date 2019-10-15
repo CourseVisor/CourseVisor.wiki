@@ -27,3 +27,14 @@ This is the search result page. After students search for a course, the website 
 This is the course review page. This page contains the main functionality to address our problem. The review page shows the course review for a particular instructor. Students are able to see the overall ratings and individual reviews for the course of the instructor. Additionally, students can click “submit a new review” to be redirected to the new review page. Lastly, students can choose to “log out” and be redirected to the home page.
 
 
+* Sign up page
+
+![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/signup.png)
+
+
+A standard sign up page. Users are required to enter the information needed to create an account. If they already have an account, they can click “log in” and the website will direct to the login page. 
+
+* Log in page
+![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/login.png)
+
+A standard login page.This page will be shown when users click “log in” anywhere in our website. Users will be required to enter username/email and password in order to log in their account. They can also click to “keep me logged in” so that browser will keep you log in unless you explicitly log out. Users can click “forgot password” to reset their password and click “sign up” if they do not have accounts on our website. 
