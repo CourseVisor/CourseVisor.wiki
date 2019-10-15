@@ -24,7 +24,7 @@ A standard sign up page. Users are required to enter the information needed to c
 
 A standard login page. This page will be shown when users click “log in” anywhere on our website. Users will be required to enter username/email and password in order to log in to their accounts. They can also click to “keep me logged in” so that the browser will keep users logged in unless users explicitly log out.
 
-## Search Result page
+## Search result page
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/searchresult.png)
 
@@ -36,12 +36,12 @@ This is the search result page. After users search for a course, the website sho
 
 This is the page when there is no existing review of a course for an instructor. In this case, the website will prompt users to submit a new review by clicking "submit new review". If users click "submit new review" but are not signed in, they will be redirected to the login page to sign in, as users must be logged in to submit reviews. 
 
-## Course Review Page
+## Course review page
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/course.png)
 This is the course review page. This page contains the main functionality to address our problem. The review page shows the course review for a particular instructor. Users are able to see the overall ratings and individual reviews for the course of the instructor. Additionally, users can click “submit new review” to be redirected to the new review page. If users click "submit new review" but are not signed in, they will be redirected to the login page to sign in, as users must be logged in to submit reviews.  Lastly, users can choose to “log out” and be redirected to the home page.
 
-## Submit new review
+## Review submission page
 
 ![](https://github.com/CourseVisor/CourseVisor/blob/master/img/prototype/new_submit_autofill.png)
 
