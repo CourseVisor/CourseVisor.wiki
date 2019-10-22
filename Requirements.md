@@ -1,16 +1,18 @@
 # Requirements
 
 ## Generic Items:
-Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text in top left corner, the user is redirected to the homepage.
+Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text in the top left corner, the user is redirected to the homepage.
+
 User Account
-Across all pages, if the user is logged in, “Hi, [username]” is displayed in the top right corner.  The button “Log out” is displayed underneath “Hi, [username]”.
-If a user clicks on log out when they are in the “submitting review page”
-The user is directed back to the course page they previously clicked on to submit a review on. 
-The user is directed back to the homepage if they started the review submission through the homepage.
-If a user clicks on the “Log Out” button, the system should log the user out and return to the same page
-If a user is not logged into the website, login and sign up buttons are displayed  in the top right corner.
-If a user clicks on the login button, the user will be directed to the login page
-If a user clicks on the sign-up button, the user will be redirected to the account creation page.
+
+* Across all pages, if the user is logged in, “Hi, [username]” is displayed in the top right corner.  The button * “Log out” is displayed underneath “Hi, [username]”.
+* If a user clicks on log out when they are in the “submitting review page”
+* The user is directed back to the course page they previously clicked on to submit a review on. 
+* The user is directed back to the homepage if they started the review submission through the homepage.
+* If a user clicks on the “Log Out” button, the system should log the user out and return to the same page
+* If a user is not logged into the website, log in and sign up buttons are displayed in the top right corner.
+* If a user clicks on the login button, the user will be directed to the login page
+* If a user clicks on the sign-up button, the user will be redirected to the account creation page.
 
 ## Homepage
 If the user clicks login, the user will be redirected to the login page.
