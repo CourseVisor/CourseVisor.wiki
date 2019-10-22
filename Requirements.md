@@ -1,5 +1,3 @@
-# Requirements
-
 ## Generic Items:
 - Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text in top left corner, the user is redirected to the homepage.
 - Across all pages, if the user is logged in, “Hi, [username]” is displayed in the top right corner.  The button “Log out” is displayed underneath “Hi, [username]”.
