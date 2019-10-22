@@ -61,8 +61,8 @@ User Account
 
 * It is required for the user to enter course name (prefix and course name) and instructor name in the “Course” and  “Instructor” fields respectively in order to successfully submit a new review.
 * It is required for the user to make numerical ratings for workload, grading, and instructor and select at least one tag.
-* If the user does not fille in all required fields which are course, instructor, numerical ratings, and tag selection and clicks submit a new review, the review will not be created and an error message will display saying “please complete required fields”.
-* If the user makes changes to all required fields which are course, instructor, numerical ratings, and tag selection and clicks submit new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for. 
+* If the user does not fille in all required fields which are course, instructor, numerical ratings, and tag selection and clicks submit a new review, the review will not be created and an error message will pop up saying “please complete required fields”,
+* If the user makes changes to all required fields which are course, instructor, numerical ratings, and tag selection and clicks "submit new review", the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for. 
 * The text review box is an optional field. Whether it is filled in or not will not affect the submission of a review when a user clicks submit new review.
 * If the user clicks Cancel, the user will be redirected to the homepage.
 * If the user clicks expand for more, the page will display a complete list of tags. 
