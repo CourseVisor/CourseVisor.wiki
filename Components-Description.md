@@ -5,7 +5,7 @@ The HomepageView is a page view that displays the homepage of the website, inclu
 * It communicates with the following:
 1. It communicates with **SubmitButtonView** to navigate users to the review submission page.
 2. It communicates with the **SearchBarView** to enable the search functions.
-3. It communicates with **SignInView** and **AccountCreationView** for users to sign in or create a new account. 
+3. It communicates with **NavBarView** for signing in, creating an account, or directing users to the homepage.
 
 # SubmitButtonView
 The view represents the “submit new review” button. It will direct users to the review submission page. 
