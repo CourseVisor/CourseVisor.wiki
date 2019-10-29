@@ -54,23 +54,23 @@ SignInView is a view that displays fields for the user to provide their username
 * The view resides on the client.
 * AccountCreationView communicates with the * UserModel through * UserController. The * AccountCreationView can ask the **UserController** to create a new user in the UserModel.
 
-# UserController - Timur
+# UserController 
 This controller is responsible for all data interactions related to users’ identifying data, including the authentication of the user, create a new account. 
 * It resides on the client-side. 
 * It communicates with the following components:
 1. It communicates with **UserModel** to authenticate users’ identities or create a new account in the database. 
 2. It communicates with  **SignInView** and **AccountCreationView** to authenticate user’s sign in or create a new account for users.
 
-# CourseController - Timur
- The controller is responsible for all data associated with the course review, including the overall course review, individual user’s review, course name, instructor name, and user identity. 
-It resides on the client-side. 
-It communicates with the following components:
-It communicates with CourseTeacherReviewModel to retrieve or add a new review for a specific combination of course name and instructor name. 
-It communicates with OverallRatingView to display a course overall rating. 
-It communicates with CourseSearchView to display the course name and instructor name in the database.
-It communicates with NewReviewView to add a new review in the database. 
-It communicates with IndividualReviewView to display an individual user’s review for a specific course. 
-It communicates with CourseTeacherReviewModel to add or retrieve data.
+# CourseController 
+The controller is responsible for all data associated with the course review, including the overall course review, individual user’s review, course name, instructor name, and user identity. 
+* It resides on the client-side. 
+* It communicates with the following components:
+1. It communicates with **CourseTeacherReviewModel** to retrieve or add a new review for a specific combination of course name and instructor name. 
+2. It communicates with **OverallRatingView** to display a course overall rating. 
+3. It communicates with **CourseSearchView** to display the course name and instructor name in the database.
+4. It communicates with **NewReviewView** to add a new review in the database. 
+5. It communicates with **IndividualReviewView** to display an individual user’s review for a specific course. 
+6. It communicates with **CourseTeacherReviewModel** to add or retrieve data.
 
 
 
