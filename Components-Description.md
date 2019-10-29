@@ -1,48 +1,47 @@
 
 # HomepageView
 The HomepageView is a page view that displays the homepage of the website, including the header, search bar, and submit a new review function.  
-It resides on the client. 
-It communicates with the following:
-It communicates with SubmitButtonView to navigate users to the review submission page.
-It communicates with the SearchBarView to enable the search functions.
-It communicates with SignInView and AccountCreationView for users to sign in or create a new account. 
+* It resides on the client. 
+* It communicates with the following:
+1. It communicates with **SubmitButtonView** to navigate users to the review submission page.
+2. It communicates with the **SearchBarView** to enable the search functions.
+3. It communicates with **SignInView** and **AccountCreationView** for users to sign in or create a new account. 
 
 # SubmitButtonView
 The view represents the “submit new review” button. It will direct users to the review submission page. 
-It resides on the client-side.
-It communicates with the following:
-It is part of the HomepageView, CourseSearchView, and ReviewView.
-It communicates with UserModel through UserController to verify user identity. 
-It directs users to either NewReviewView or SignInView according to the user’s identity.
+* It resides on the client-side.
+* It communicates with the following:
+1. It is part of the **HomepageView**, **CourseSearchView**, and **ReviewView**.
+2. It communicates with **UserModel** through **UserController** to verify user identity. 
+3. It directs users to either **NewReviewView** or **SignInView** according to the user’s identity.
 
 # CourseSearchView
 It displays the search results from the SearchBarView.
-It resides on the client-side. 
-It communicates with the following:
-It communicates with CourseTeacherReviewModel through CourseController to search the database for the result. 
+* It resides on the client-side. 
+* It communicates with **CourseTeacherReviewModel** through **CourseController** to search the database for the result. 
 
 
 # NewReviewView
-It displays the content of the review submission page.
-It resides on the client-side. 
-It communicates with the following:
-It communicates with the CourseTeacherReviewModel through CourseController to store user’s ratings. 
-It communicates with the UserModel through UserController to retrieve the user’s identity.
-It communicates with HomepageView to direct users to the homepage if users click “cancel”.
+* It displays the content of the review submission page.
+* It resides on the client-side. 
+* It communicates with the following:
+1. It communicates with the **CourseTeacherReviewModel** through **CourseController** to store user’s ratings. 
+2. It communicates with the **UserModel** through **UserController** to retrieve the user’s identity.
+3. It communicates with **HomepageView** to direct users to the homepage if users click “cancel”.
 
 # NavBarView
- The NavBarView is a navigation bar that appears at the top of every page of the website that allows users to easily navigate to the homepage and user authentication (Sign in, sign up, logout).
-The NavBarView resides on the client.
-The NavBarView communicates with the following components:
-It communicates with the HomepageView to direct the user to the homepage.
-It communicates with the SignInView to direct users to the sign-in page. 
-It communicates with AccountCreationView for creating a new account. 
+The NavBarView is a navigation bar that appears at the top of every page of the website that allows users to easily navigate to the homepage and user authentication (Sign in, sign up, logout).
+* The NavBarView resides on the client.
+* The NavBarView communicates with the following components:
+1. It communicates with the **HomepageView** to direct the user to the homepage.
+2. It communicates with the **SignInView** to direct users to the sign-in page. 
+3. It communicates with **AccountCreationView** for creating a new account. 
 
 # SearchBarView
 The Search bar is an input box with a search button that appears on every page except the submit review page and login/logout page.
-The view resides on the client
- SearchBarView communicates with the following components:
-It communicates with CourseSearchView through CourseController in order to display search results.
+* The view resides on the client
+* SearchBarView communicates with the following components:
+It communicates with **CourseSearchView** through CourseController in order to display search results.
 
 
 # SignInView
