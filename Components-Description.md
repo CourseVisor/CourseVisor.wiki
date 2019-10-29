@@ -76,52 +76,45 @@ The controller is responsible for all data associated with the course review, in
 
 # OverallRatingView
 This view shows the overall ratings at each course review page, including the numerical ratings for workload, grading, instructor, and the tags for the course review. 
-The view resides on the client-side.
-It communicates with the following components: 
-It communicates with the CourseInfoView to retrieve data about the course name and instructor name. 
-It communicates with CourseTeacherReviewModel through CourseController to retrieve data about the overall ratings. 
-It is part of the CourseInstructorView to display the whole review page. 
+* The view resides on the client-side.
+* It communicates with the following components: 
+1. It communicates with the **CourseInfoView** to retrieve data about the course name and instructor name. 
+2. It communicates with **CourseTeacherReviewModel** through **CourseController** to retrieve data about the overall ratings. 
+3. It is part of the **CourseInstructorView** to display the whole review page. 
 
 # IndividualReviewView
 The ratings are individual ratings in the course review page. It shows the individual user’s review of the course.
-The view resides on the client-side.
-It communicates with the following components:
-It communicates with the UserModel through UserController to retrieve data in order to identify the user’s identity. 
-It communicates with CourseTeacherReviewModel through CourseController to retrieve data about the individual user’s ratings.
-It is part of the CourseInstructorView to display the whole rating for a course. 
-
-# CourseInstructorView (on Course page)
-This view displays the teacher’s name for a specific course.
-The view resides on the client-side.
-InstructorView communicates with the following components:
-
-
+* The view resides on the client-side.
+* It communicates with the following components:
+1. It communicates with the UserModel through UserController to retrieve data in order to identify the user’s identity. 
+2. It communicates with CourseTeacherReviewModel through CourseController to retrieve data about the individual user’s ratings.
+3. It is part of the CourseInstructorView to display the whole rating for a course. 
 
 # ReviewView
 It displays an individual course review for a specific instructor. 
-It resides on the client-side. 
-It communicates with the following components:
-It interacts with  CourseTeacherReviewModel through CourseController to retrieve user’s reviews in the database. 
-It interacts with UserModel through UserController to retrieve user’s identifying data. 
-It communicates with CourseInfoView to display the course name and instructor name. 
-It communicates with NavBarView to display the header. 
+* It resides on the client-side. 
+* It communicates with the following components:
+1. It interacts with  CourseTeacherReviewModel through CourseController to retrieve user’s reviews in the database. 
+2. It interacts with UserModel through UserController to retrieve user’s identifying data. 
+3. It communicates with CourseInfoView to display the course name and instructor name. 
+4. It communicates with NavBarView to display the header. 
 
 
 # CourseInfoView
-This view displays course name (prefix and course number) and instructor name. It appears at each course review page and review submission page if the user triggers autofill function. 
-It resides on the client-side.
-It communicates with:
- CourseTeacherReviewModel through CourseController to retrieve data and authenticate the course name.
- CourseSearchView to retrieve information about course name and instructor name
+This view displays course name (prefix and course number) and instructor name. It appears at each course review page and reviews submission page if the user triggers autofill function. 
+* It resides on the client-side.
+* It communicates with:
+1. CourseTeacherReviewModel through CourseController to retrieve data and authenticate the course name.
+2. CourseSearchView to retrieve information about course name and instructor name
 
 
 # UserModel
 The UserModel is a model that stores all of the user information. The structure of this model will be as following:
-The model resides on the server.
-It communicates with UserController to exchange information related to users’ identity, including username, email, and password. 
+* The model resides on the server.
+* It communicates with UserController to exchange information related to users’ identity, including username, email, and password. 
 
 # CourseTeacherReviewModel
-The CourseTeacherReviewModel is a model that stores all of the reviews for each course-teacher combination. The structure of this model will be as following:
-
-The model resides on the server-side.
-It communicates with CourseController to exchange data associated with reviews for a course-instructor combination, including an individual review from a specific user or the overall review for a single combination. 
+* The CourseTeacherReviewModel is a model that stores all of the reviews for each course-teacher combination. 
+* The model resides on the server-side.
+* The structure of this model will be as following:
+1. It communicates with CourseController to exchange data associated with reviews for a course-instructor combination, including an individual review from a specific user or the overall review for a single combination. 
