@@ -22,7 +22,7 @@ It displays the search results from the SearchBarView.
 
 
 # NewReviewView
-* It displays the content of the review submission page.
+It displays the content of the review submission page.
 * It resides on the client-side. 
 * It communicates with the following:
 1. It communicates with the **CourseTeacherReviewModel** through **CourseController** to store user’s ratings. 
@@ -46,20 +46,20 @@ It communicates with **CourseSearchView** through CourseController in order to d
 
 # SignInView
 SignInView is a view that displays fields for the user to provide their username or email and password to log in.
-The view resides on the client.
-SignInView communicates with the UserModel through UserController. The SignInView can ask the UserController to authenticate the user and log the user in.
+* The view resides on the client.
+* SignInView communicates with the **UserModel** through **UserController**. The SignInView can ask the UserController to authenticate the user and log the user in.
 
 # AccountCreationView
  This view enables users to create an account with necessary information filled in. 
-The view resides on the client.
- AccountCreationView communicates with the UserModel through UserController. The AccountCreationView can ask the UserController to create a new user in the UserModel.
+* The view resides on the client.
+* AccountCreationView communicates with the * UserModel through * UserController. The * AccountCreationView can ask the **UserController** to create a new user in the UserModel.
 
 # UserController - Timur
 This controller is responsible for all data interactions related to users’ identifying data, including the authentication of the user, create a new account. 
-It resides on the client-side. 
-It communicates with the following components:
-It communicates with UserModel to authenticate users’ identities or create a new account in the database. 
-It communicates with  SignInView and AccountCreationView to authenticate user’s sign in or create a new account for users.
+* It resides on the client-side. 
+* It communicates with the following components:
+1. It communicates with **UserModel** to authenticate users’ identities or create a new account in the database. 
+2. It communicates with  **SignInView** and **AccountCreationView** to authenticate user’s sign in or create a new account for users.
 
 # CourseController - Timur
  The controller is responsible for all data associated with the course review, including the overall course review, individual user’s review, course name, instructor name, and user identity. 
