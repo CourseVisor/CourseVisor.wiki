@@ -115,12 +115,12 @@ It communicates with:
  CourseSearchView to retrieve information about course name and instructor name
 
 
-# UserModel - Timur
+# UserModel
 The UserModel is a model that stores all of the user information. The structure of this model will be as following:
 The model resides on the server.
 It communicates with UserController to exchange information related to users’ identity, including username, email, and password. 
 
-# CourseTeacherReviewModel - Timur
+# CourseTeacherReviewModel
 The CourseTeacherReviewModel is a model that stores all of the reviews for each course-teacher combination. The structure of this model will be as following:
 
 The model resides on the server-side.
