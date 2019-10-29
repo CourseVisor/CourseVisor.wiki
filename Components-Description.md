@@ -86,7 +86,7 @@ This view shows the overall ratings at each course review page, including the nu
 The ratings are individual ratings in the course review page. It shows the individual user’s review of the course.
 * The view resides on the client-side.
 * It communicates with the following components:
-1. It communicates with the UserModel through UserController to retrieve data in order to identify the user’s identity. 
+1. It communicates with the **UserModel** through **UserController** to retrieve data in order to identify the user’s identity. 
 2. It communicates with **CourseTeacherReviewModel** through CourseController to retrieve data about the individual user’s ratings.
 3. It is part of the **CourseInstructorView** to display the whole rating for a course. 
 
@@ -104,7 +104,7 @@ It displays an individual course review for a specific instructor.
 This view displays course name (prefix and course number) and instructor name. It appears at each course review page and reviews submission page if the user triggers autofill function. 
 * It resides on the client-side.
 * It communicates with:
-1. **CourseTeacherReviewModel** through CourseController to retrieve data and authenticate the course name.
+1. **CourseTeacherReviewModel** through **CourseController** to retrieve data and authenticate the course name.
 2. **CourseSearchView** to retrieve information about course name and instructor name
 
 
