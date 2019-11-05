@@ -30,7 +30,7 @@ We will use a jest test. The test will pass if the user is redirected to the log
 > We will use a Jest test. The test will pass if an error message displays after the user clicks on the magnifying glass without any text in the search bar.
 * If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
 > We will use a Jest test. The test will pass if the search result page for the search input is displayed after the magnifying glass is clicked by the user.
-### Account Creation
+## Account Creation
 * If the user clicks sign up and an account with the same email already exists, the account will not be created and an error message will be shown that says “Account with this email already exists”.
 > We will use a manual test. The test will pass if the error message displays when the user clicks sign up using an email that the user previously used for a different account and knows that the respective account already exists in the database.
 * If the user clicks sign up and an account with the username or email address already exists, the account will not be created and an error message will be shown that says “Account with this username already exists”.
