@@ -15,3 +15,31 @@ This is the plan for the development of our product.
 * The agenda will be people first talking about what they have accomplished since the last meeting, the problems they have. We will discuss as a whole group to help each find a good solution. 
 * Secondly, we will examine the work done during the last week and see whether we are satisfied with the work. 
 * The next step will be talking about the plans for the whole team and each individual. We will talk about the minimum requirement for each team member to accomplish until the next meeting. We will also discuss the potential problems and how we can better help each other to address the problems. 
+
+# What tools will you use to communicate?
+* We will use Slack for general messages, sharing code, etc. We prefer Slack since all of us already have it and use it regularly and it has easy syntax for sharing code. Alternatives include iMessenger since we already formed a group and it is convenient to use, but it does not offer easy code sharing.  
+
+* We will use Google Hangouts for video calls if necessary. Since we are already meeting twice a week, we might not necessarily need video calls, but if needed, we prefer Google Hangout because we all already have it and it also works well with Slack, our primary communication tool.
+
+# Who will own components in your architecture?
+
+* Brian: HomePageView, CourseSearchView, NewReviewView, ReviewView
+* Alex: NavBarView, SignInView, AccountCreationView
+* Timur: SearchBarView, UserController, CourseController, IndividualReviewView, CourseInfoView, UserModel, CourseTeacherReviewModel
+* Aimee: SubmitButtonView
+* Albert: OverallRatingView
+
+* When deciding who will be responsible for each component, we assign work to people so that the components they are responsible for could form a bigger function.  In this case, developers could incrementally develop the function of smaller components that built previously by themselves. For instance, Timur is responsible for all the components related to the model. This means he will build the two databases needed for the website all by himself so that it is clear he will make sure all the functions related to the database are correct. Alex is responsible for the components that have similar functionality and serve the same purpose, which is to authenticate the user's identity. Using this method to assign work, we want to make sure developers are clear about the work that will achieve in the context of the whole project and thus we hope to achieve higher productivity. 
+
+# What is the timeline?
+**Milestone**|**Components Included**|**Deadlines**
+:-----:|:-----:|:-----:
+Produce high fidelity prototype for all pages|N/A|5-Nov
+Set up a Database (Firebase)|UserModel, CourseTeacherReviewModel|5-Nov
+Implement Sign In/Sign Up pages|NavBarView, Sign In, Sign up, UserController|7-Nov
+Implement Homepage |SubmitButtonView, SearchBarView, HomePageView, SubmitButtonView|14-Nov
+Implement Search Result Page|InstructorView, CourseSearchView|21-Nov
+Implement New review page|NewReviewView, CourseController|28-Nov
+Implement Course Review Page|OverallRatingView, ReviewView, CourseInfoView, IndividualReviewView|28-Nov
+Final verification|Verify and test the website’s all functionality |4-Dec
+Release| All components |5-Dec
