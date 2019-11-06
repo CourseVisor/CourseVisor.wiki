@@ -80,7 +80,7 @@ Review Page
 > We will use a Jest test. The test will pass if an error message displays saying “please complete required fields” if the user does not fill in all required fields which are course, instructor, numerical ratings, and clicks submit a new review.
 * If the user clicks confirm button, the error message will disappear and the user may continue to edit the review on their previous work.
 > We will use a Jest test. The test will pass if the error message will disappear and the user may continue to edit the review on their previous work if the user clicks the confirm button.
-* If the user makes changes to all required fields which are course, instructor, numerical ratings, and tag selection and clicks submit the new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for.
+* If the user makes changes to all required fields which are course, instructor, and numerical ratings and clicks submit the new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for.
 > We will use a Jest test. The test will pass if the review is successfully created and if the user is redirected to the review page for the course that the review was for.
 * The text review box is an optional field. Whether it is filled in or not will not affect the submission of a review when a user clicks to submit a new review.
 > We will use the jest test. The test will pass if a new review is able to be successfully submitted either with or without filling out the text review box as long as all the other inputs that are set as required are correctly filled in.
