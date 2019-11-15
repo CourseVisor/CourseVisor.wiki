@@ -38,7 +38,7 @@ Produce high fidelity prototype for all pages|N/A|5-Nov
 Set up a Database (Firebase)|UserModel, CourseTeacherReviewModel|5-Nov
 Implement Sign In/Sign Up pages|NavBarView, Sign In, Sign up, UserController|7-Nov
 Implement Homepage |SubmitButtonView, SearchBarView, HomePageView|14-Nov
-Implement Search Result Page|InstructorView, CourseSearchView|21-Nov
+Implement Search Result Page|CourseSearchView|21-Nov
 Implement New review page|NewReviewView, CourseController|28-Nov
 Implement Course Review Page|OverallRatingView, ReviewView, CourseInfoView, IndividualReviewView|28-Nov
 Final verification|Verify and test the website’s all functionality |4-Dec
