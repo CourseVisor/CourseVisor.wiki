@@ -9,8 +9,9 @@ Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text
 ```complete```
 The user is directed back to the review page after submitting a new review for the respective course and instructor.
 
-* If a user clicks on the “Log Out” button, the system should log the user out.
-> We will use manual testing. The test will pass if the user sees the “Log In” & “Sign Up” buttons in the top right corner, and when clicking on ‘Submit New Review’ on the homepage, the system should redirect the user to the ‘Login’ page.
+```complete``` 
+If a user clicks on the “Log Out” button, the system should log the user out.
+
 * If a user clicks on the “Log Out” button, the user will be redirected to the homepage.
 > We will use a jest test. The test will pass if the user is redirected to the homepage after clicking the logout button.
 * If a user is not logged into the website, login and sign up buttons are displayed in the top right corner.
