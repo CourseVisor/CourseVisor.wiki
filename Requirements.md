@@ -13,13 +13,14 @@ The user is directed back to the review page after submitting a new review for t
 If a user clicks on the “Log Out” button, the system should log the user out.
 
 * If a user clicks on the “Log Out” button, the user will be redirected to the homepage.
-> We will use a jest test. The test will pass if the user is redirected to the homepage after clicking the logout button.
-* If a user is not logged into the website, login and sign up buttons are displayed in the top right corner.
-> We will use a manual test. The test will pass if the login and signup buttons are shown in the top right corner, and when the users log out when signed in, the login and signup button will show up in the top right corner again.
-* If a user clicks on the login button, the user will be directed to the login page.
-> We will use a jest test. The test will pass if the user is redirected to the login page after clicking on the login button.
-* If a user clicks on the sign-up button, the user will be redirected to the account creation page.
-> We will use a jest test. The test will pass if the user is redirected to the account creation page after clicking on the signup button.
+
+```complete``` 
+If a user is not logged into the website, login and sign up buttons are displayed in the top right corner.
+
+```complete``` If a user clicks on the login button, the user will be directed to the login page.
+
+```complete``` If a user clicks on the sign-up button, the user will be redirected to the account creation page.
+
 ## Homepage
 * If the user clicks login, the user will be redirected to the login page.
 > We will use a Jest test. The test will pass if the user is redirected to the login page after clicking login.
