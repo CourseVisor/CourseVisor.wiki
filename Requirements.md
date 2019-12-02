@@ -1,5 +1,5 @@
 ## Generic Items:
-* <code style="color:blue">complete</code>Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text in the top left corner, the user is redirected to the homepage.
+* <code>complete</code>Across all pages, if the user clicks on the CourseVisor Logo or CourseVisor text in the top left corner, the user is redirected to the homepage.
 > We will use a jest test. The test will pass if the redirection to the homepage is successful after clicking on the CourseVisor logo or test.
 * Across all pages, if the user is logged in, “Hi, [username]” is displayed in the top right corner. The button “Log out” is displayed underneath “Hi, [username]”.
 > We will use manual testing. We will use a test account to log in and check whether the name displayed on the top right corner is the same as the test account’s name. If they are the same, the test is passed. 
