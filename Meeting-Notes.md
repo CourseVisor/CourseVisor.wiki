@@ -1,1 +1,0 @@
-The meeting notes for our team.
