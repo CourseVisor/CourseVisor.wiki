@@ -57,5 +57,5 @@ Release| All components |5-Dec
 
 ### Requirement and verification process
 
-Please refer to the [requirements wiki page](https://github.com/CourseVisor/CourseVisor/wiki/Requirements).
+Please refer to the [requirements wiki page](https://github.com/CourseVisor/CourseVisor/wiki/Verification).
 
