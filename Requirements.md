@@ -22,12 +22,8 @@ If a user is not logged into the website, login and sign up buttons are displaye
 ```complete``` If a user clicks on the sign-up button, the user will be redirected to the account creation page.
 
 ## Homepage
-* If the user clicks login, the user will be redirected to the login page.
-> We will use a Jest test. The test will pass if the user is redirected to the login page after clicking login.
-* If the user clicks sign up, the user will be redirected to the account creation page.
-> We will use a Jest test. The test will pass if the user is redirected to the account creation page after clicking the signup.
-* If the user clicks submit a review and is logged in, the user will be redirected to the review submission page.
-> We will manual test. We will use a test account and log that account in. In this case, we will click the “submit new review” on the homepage. The test will be passed is the click direct users to the review submission page. 
+```complete```If the user clicks submit a review and is logged in, the user will be redirected to the review submission page.
+
 * If the user clicks on submit a review and is not logged in, the user will be redirected to the login page.
 > We will use manual testing. The test will pass if the redirection to the homepage is successful after clicking on “Submit New Review” button, while being logged out.
 * If the user clicks on the CourseVisor logo or text, the user will reload the homepage.
