@@ -12,7 +12,7 @@ The user is directed back to the review page after submitting a new review for t
 ```complete``` 
 If a user clicks on the “Log Out” button, the system should log the user out.
 
-* If a user clicks on the “Log Out” button, the user will be redirected to the homepage.
+```complete``` If a user clicks on the “Log Out” button, the user will be redirected to the homepage.
 
 ```complete``` 
 If a user is not logged into the website, login and sign up buttons are displayed in the top right corner.
