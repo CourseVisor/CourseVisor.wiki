@@ -28,7 +28,7 @@ If a user is not logged into the website, login and sign up buttons are displaye
 
 ```complete```If the user clicks on the CourseVisor logo or text, the user will reload the homepage.
 
-* If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
+```complete```If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
 
 ```complete```If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
 
@@ -50,7 +50,7 @@ If a user is not logged into the website, login and sign up buttons are displaye
 
 ```complete```If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
 
-* If the user clicks on the magnifying glass with text for a course that is in the database and there are reviews for the course, the search query will remain in the search bar and the course title will be displayed in the middle of the screen. The page will display professors of the course below.
+```complete```If the user clicks on the magnifying glass with text for a course that is in the database and there are reviews for the course, the search query will remain in the search bar and the course title will be displayed in the middle of the screen. The page will display professors of the course below.
 
 ```complete```If the user clicks on a professor, the user will be redirected to the review page of the course for the professor.
 
@@ -79,7 +79,7 @@ _note: instead of showing up an error message and letting the user to click the 
 
 ```complete```The text review box is an optional field. Whether it is filled in or not will not affect the submission of a review when a user clicks to submit a new review.
 
-* If the user clicks Cancel, the user will be redirected to the homepage.
+```complete```If the user clicks Cancel, the user will be redirected to the homepage.
 
 ```complete```Each little square in the numerical ratings represents 1 point with 5 points totally.
 
