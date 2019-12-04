@@ -40,12 +40,12 @@ If a user is not logged into the website, login and sign up buttons are displaye
 ```complete```If the user clicks sign up and the email and username have not been previously used and the inputs in the “password and “confirm password” fields match, the account will be successfully created and the user will be redirected to the homepage.
 
 
-Account Log In
+## Account Log In
 ```complete```If the user clicks login and there is no account with a matching username or email and password, the user will fail to log in and an error message will show that says “Incorrect username, email, or password”.
 
 ```complete```If the user clicks login and there is an existing account with a matching username or email and password, the user will be logged in and redirected to the homepage.
 
-Search
+## Search
 ```complete```If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
 
 ```complete```If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
