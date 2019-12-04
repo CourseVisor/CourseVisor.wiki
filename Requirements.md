@@ -75,13 +75,12 @@ Search
 
 _note: instead of showing up an error message and letting the user to click the error message to dismiss it, we are just showing a red error message next to the button, which is a more common practice in the industry._
 
-* If the user makes changes to all required fields which are course, instructor, and numerical ratings and clicks submit the new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for.
-> We will use a Jest test. The test will pass if the review is successfully created and if the user is redirected to the review page for the course that the review was for.
-* The text review box is an optional field. Whether it is filled in or not will not affect the submission of a review when a user clicks to submit a new review.
-> We will use the jest test. The test will pass if a new review is able to be successfully submitted either with or without filling out the text review box as long as all the other inputs that are set as required are correctly filled in.
+```complete```If the user makes changes to all required fields which are course, instructor, and numerical ratings and clicks submit the new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for.
+
+```complete```The text review box is an optional field. Whether it is filled in or not will not affect the submission of a review when a user clicks to submit a new review.
+
 * If the user clicks Cancel, the user will be redirected to the homepage.
-> We will use the jest test. The test will pass if the website redirects the users back to the homepage whenever the cancel button is clicked.
-* Each little square in the numerical ratings represents 1 point with 5 points totally.
-> We will a manual test. We will use the test account to submit a new review and mark the numerical ratings we did. After submitting the review, we will look at the review page again to see whether the result fits our record.
+
+```complete```Each little square in the numerical ratings represents 1 point with 5 points totally.
 
 ```complete```If the user is logged in and clicks “submit new review” page on any course review page, the user will be redirected to the review submission page, with the course instructor and course name fields auto-filled with the course instructor and course name of the previous review page.
