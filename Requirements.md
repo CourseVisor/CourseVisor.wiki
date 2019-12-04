@@ -59,8 +59,8 @@ Search
 ## No existing review page
 ```complete```If the user clicks on the submit new review button and is logged in, the user will be redirected to the review submission page.
 
-* If the user is logged in and clicks “submit new review” page on this page, the user will be redirected to the review submission page, with the course instructor and course name fields auto-filled with the course instructor and course name of the previous review page.
-> We will use manual testing. We will log in to the website with a pre-existed test account and click the button on the review page. The test will pass if the course name and instructor text inputs are auto-filled with the correct course and instructor.
+```complete```If the user is logged in and clicks “submit new review” page on this page, the user will be redirected to the review submission page, with the course instructor and course name fields auto-filled with the course instructor and course name of the previous review page.
+
 * If the user is not logged in and clicks the “submit new review” page on this page, the user will be redirected to the login page.
 > We will use manual testing. We will not be logging in to the website and click on the button in the review page. The test will pass if we are redirected to the login page.
 * If the user hovers the pointer over the question mark next to the title of each numerical rating, a hint will appear to explain the meaning of that specific rating's concept and the interpretation of the numerical rating. When the pointer moves out of the question mark area, the hint will disappear. All numerical ratings are on a Likert scale from 1 through 5.
@@ -84,3 +84,5 @@ Search
 > We will use the jest test. The test will pass if the website redirects the users back to the homepage whenever the cancel button is clicked.
 * Each little square in the numerical ratings represents 1 point with 5 points totally.
 > We will a manual test. We will use the test account to submit a new review and mark the numerical ratings we did. After submitting the review, we will look at the review page again to see whether the result fits our record.
+
+```complete```If the user is logged in and clicks “submit new review” page on any course review page, the user will be redirected to the review submission page, with the course instructor and course name fields auto-filled with the course instructor and course name of the previous review page.
