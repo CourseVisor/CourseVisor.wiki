@@ -73,7 +73,7 @@ Search
 
 ```complete```If the user clicks confirm button, the error message will disappear and the user may continue to edit the review on their previous work.
 
-_note: instead of showing up an error message and letting the user to click the error message to dismiss it, we are just showing a red error message next to the button, which is more common practice in the industry._
+_note: instead of showing up an error message and letting the user to click the error message to dismiss it, we are just showing a red error message next to the button, which is a more common practice in the industry._
 
 * If the user makes changes to all required fields which are course, instructor, and numerical ratings and clicks submit the new review, the review will be successfully created and the user will be redirected to the review page for the course that the newly submitted review was for.
 > We will use a Jest test. The test will pass if the review is successfully created and if the user is redirected to the review page for the course that the review was for.
