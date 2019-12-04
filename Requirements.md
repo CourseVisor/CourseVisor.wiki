@@ -24,47 +24,41 @@ If a user is not logged into the website, login and sign up buttons are displaye
 ## Homepage
 ```complete```If the user clicks submit a review and is logged in, the user will be redirected to the review submission page.
 
-* If the user clicks on submit a review and is not logged in, the user will be redirected to the login page.
-> We will use manual testing. The test will pass if the redirection to the homepage is successful after clicking on “Submit New Review” button, while being logged out.
-* If the user clicks on the CourseVisor logo or text, the user will reload the homepage.
-> We will use a Jest test. The test will pass if the homepage is reloaded after clicking on the CourseVisor logo or test.
+```complete```If the user clicks on submit a review and is not logged in, the user will be redirected to the login page.
+
+```complete```If the user clicks on the CourseVisor logo or text, the user will reload the homepage.
+
 * If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
-> We will use a Jest test. The test will pass if an error message displays after the user clicks on the magnifying glass without any text in the search bar.
-* If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
-> We will use a Jest test. The test will pass if the search result page for the search input is displayed after the magnifying glass is clicked by the user.
+
+```complete```If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
+
 ## Account Creation
-* If the user clicks sign up and an account with the same email already exists, the account will not be created and an error message will be shown that says “Account with this email already exists”.
-> We will use a manual test. The test will pass if the error message displays when the user clicks sign up using an email that the user previously used for a different account and knows that the respective account already exists in the database.
-* If the user clicks sign up and an account with the username or email address already exists, the account will not be created and an error message will be shown that says “Account with this username already exists”.
-> We will use a manual test. We will first create a test account in the database and use the same username to create an account on the account creation page. We will also use the same email address to do so. If the user failed to create an account in both of the two cases, the test is passed. 
-* If the user clicks sign up and the input in the “confirm password” field does not match the input in the “password” field, the account will not be created and an error message will be shown that says “Passwords do not match”.
-> We will use a Jest test. The test will pass if an error message that says “Passwords do not match” shows up after the user inputs mismatching passwords and clicks sign up.
-* If the user clicks sign up and the email and username have not been previously used and the inputs in the “password and “confirm password” fields match, the account will be successfully created and the user will be redirected to the login screen.
-> We will use a manual test. The test will pass if the user is directed to the login screen previously unregistered “password” and “confirm password” are provided by the users
-* If the user clicks login, the user will be redirected to the login page.
-> We will use a Jest test. The test will pass if the user is redirected to the login page after the user clicks the login.
+```complete```If the user clicks sign up and an account with the same email already exists, the account will not be created and an error message will be shown that says “Account with this email already exists”.
+
+```complete```If the user clicks sign up and the input in the “confirm password” field does not match the input in the “password” field, the account will not be created and an error message will be shown that says “Passwords do not match”.
+
+```complete```If the user clicks sign up and the email and username have not been previously used and the inputs in the “password and “confirm password” fields match, the account will be successfully created and the user will be redirected to the homepage.
+
+
 Account Log In
-* If the user clicks login and there is no account with a matching username or email and password, the user will fail to log in and an error message will show that says “Incorrect username, email, or password”.
-> We will use manual test. We will delete our previous test account from the database so that we know an account that does not exist in the database. We will use the deleted test account’s email address, username, and password to log in. If the log in failed, the test passed. 
-* If the user clicks login and there is an existing account with a matching username or email and password, the user will be logged in and redirected to the homepage.
-> We will use a manual test. We will first create a testing account in the database. We will use the test account’s username, email, and password in the login interface. The test will be passed if we are redirected to the homepage and users can see the test account’s name display on the top right corner. 
+```complete```If the user clicks login and there is no account with a matching username or email and password, the user will fail to log in and an error message will show that says “Incorrect username, email, or password”.
+
+```complete```If the user clicks login and there is an existing account with a matching username or email and password, the user will be logged in and redirected to the homepage.
+
 Search
-* If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
-> We will use a Jest test. The test will pass if an error message appears that asks the user to provide a class to search after clicking on the magnifying glass without any text in the search bar.
-* If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
-> We will use a Jest test. The test will pass if the user will be redirected to a search result page for the input after the user provides input in the search bar and clicks on the magnifying glass.
+```complete```If the user clicks on the magnifying glass without any text in the search bar, an error message will appear that asks the user to provide a class to search.
+
+```complete```If the user provides input in the search bar and clicks on the magnifying glass, the user will be redirected to a search result page for the input.
+
 * If the user clicks on the magnifying glass with text for a course that is in the database and there are reviews for the course, the search query will remain in the search bar and the course title will be displayed in the middle of the screen. The page will display professors of the course below.
-> We will use a manual test. The test will pass if the user knows that there are existing reviews for a specific course and instructor and searches for the same course, the 
-* If the user clicks on a professor, the user will be redirected to the review page of the course for the professor.
-> We will use a Jest test. The test will pass if the user is redirected to the review page of the course for the professor after the user clicks on a professor.
-* If the user clicks on the magnifying glass with text for a course that is not in the database, the user will be redirected to the no existing review page.
-> We will use a Manual test. The test will pass if the user is redirected to the results page with text “No Existing Review” in the middle of the page after the user clicks on the magnifying glass, given that there is no such course in the database.
+
+```complete```If the user clicks on a professor, the user will be redirected to the review page of the course for the professor.
+
+```complete```If the user clicks on the magnifying glass with text for a course that is not in the database, the user will be redirected to the no existing review page.
+
 ## No existing review page
-* If the user clicks on the submit new review button and is not logged in, the user will be redirected to the login page.
-> We will use a Manual test. We will not log in and try to click the submit button. The test will be passed if we redirected to the login page after the click. 
-* If the user clicks on the submit new review button and is logged in, the user will be redirected to the review submission page.
-> We will use a manual test. We will log in to the website using a pre-existed test account, and click the submit new review button. If the user directed to the review submission page, the test passed.
-Review Page
+```complete```If the user clicks on the submit new review button and is logged in, the user will be redirected to the review submission page.
+
 * If the user is logged in and clicks “submit new review” page on this page, the user will be redirected to the review submission page, with the course instructor and course name fields auto-filled with the course instructor and course name of the previous review page.
 > We will use manual testing. We will log in to the website with a pre-existed test account and click the button on the review page. The test will pass if the course name and instructor text inputs are auto-filled with the correct course and instructor.
 * If the user is not logged in and clicks the “submit new review” page on this page, the user will be redirected to the login page.
